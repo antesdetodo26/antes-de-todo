@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ANTES DE TODO — Información con criterio. Noticias, deportes, cultura y entretenimiento, todo en un solo lugar.">
+<title>ANTES DE TODO — Información con criterio</title>
+<link rel="icon" href="img/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://connect.facebook.net">
+<link rel="preconnect" href="https://www.facebook.com">
+<link rel="preconnect" href="https://www.tiktok.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<div class="fondo-nav" id="fondoNav"></div>
+
+<div id="fb-root"></div>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v19.0"></script>
+
+<header id="cabecera">
+<a href="#inicio" class="logo">
+<img src="img/logo.jpeg" alt="Logo de ANTES DE TODO" decoding="async">
+<div>
+<div class="nombre">Antes de Todo</div>
+<div class="lema">Información con criterio</div>
+</div>
+</a>
+
+<nav id="menuPrincipal">
+<a href="#inicio">Inicio</a>
+<a href="#programa">Programa</a>
+<a href="#noticias">Noticias</a>
+<a href="#deportes">Deportes</a>
+<a href="#cultura">Cultura</a>
+<a href="#entretenimiento">Entretenimiento</a>
+<a href="#entrevista">Entrevista</a>
+<a href="#agenda">Invitados</a>
+<a href="#videos">Videos</a>
+<a href="#envivo">En Vivo</a>
+<a href="#galeria">Galería</a>
+<a href="#patrocinadores">Patrocinadores</a>
+<a href="#auspiciadores">Auspiciadores</a>
+<a href="#foro">Foro</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<div class="acciones-header">
+<button id="darkBtn" class="icono-btn" type="button" aria-label="Cambiar a modo claro">
+<svg id="iconoModo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+</button>
+<button id="musicBtn" class="icono-btn" type="button" aria-label="Reproducir música">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+</button>
+<button id="menuBtn" class="icono-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuPrincipal">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+</div>
+</header>
+
+<main>
+
+<section id="inicio">
+<div class="hero-media">
+<img src="img/portada.jpeg" alt="Imagen de portada de ANTES DE TODO" decoding="async" fetchpriority="high">
+<div class="hero-contenido">
+<h1>Antes<br>de Todo</h1>
+<p class="lema">// Información con criterio</p>
+<div class="hero-botones">
+<a href="#noticias" class="btn-primario">Ver noticias</a>
+<a href="#envivo" class="btn-fantasma">Ver en vivo</a>
+</div>
+</div>
+</div>
+
+<div class="cintillo" id="ultima-hora">
+<div class="etiqueta"><span class="punto-vivo"></span><span class="texto-etiqueta">Última hora</span></div>
+<div class="cintillo-pista">
+<div class="cintillo-texto" id="textoCintillo">
+<!-- Edita los titulares en el array "titularesCintillo" dentro de js/script.js -->
+<span>ÚLTIMA HORA | Bienvenidos a ANTES DE TODO, información con criterio</span>
+<span> Las noticias que marcan la jornada, primero en tu pantalla</span>
+<span>Bolivia y el mundo en un solo lugar</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="programa" class="franja-suave revelar">
+<div class="envoltorio">
+<span class="ojo">Sobre nosotros</span>
+<h2 class="titulo-seccion">El programa</h2>
+<div class="programa-grid">
+<img src="img/programa-destacado.jpg.jpeg" alt="Presentadores del programa" loading="lazy" decoding="async">
+<div>
+<p>Antes de Todo es un espacio informativo que reúne, en un solo lugar, las noticias, el deporte, la cultura y el entretenimiento que le importan a nuestra comunidad. Cada emisión combina rigor periodístico con cercanía, para que estar informado no sea una tarea, sino un hábito agradable.</p>
+<div class="programa-lista">
+<div class="programa-item"><div class="marca">Misión</div><div><p>Brindar a la audiencia información veraz, actualizada y de interés público, combinada con contenidos culturales, educativos y de entretenimiento que contribuyan al desarrollo de una ciudadanía informada, crítica y participativa, promoviendo valores de respeto, responsabilidad y compromiso con la comunidad.</p></div></div>
+<div class="programa-item"><div class="marca">Visión</div><div><p>Convertirse en un programa de referencia a nivel local y nacional, reconocido por su credibilidad, calidad informativa, diversidad de contenidos y cercanía con la audiencia, siendo un espacio que informe, eduque y entretenga de manera responsable e innovadora.</p></div></div>
+<div class="programa-item"><div class="marca">Objetivo</div><div><p>Informar, educar y entretener a la población mediante la difusión de noticias, acontecimientos policiales, contenidos culturales, temas de actualidad y segmentos de entretenimiento, fomentando la participación ciudadana y el acceso a información relevante para la comunidad.</p></div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="noticias" class="revelar">
+<div class="envoltorio">
+<span class="ojo">Al día</span>
+<h2 class="titulo-seccion">Noticias</h2>
+<p class="intro-seccion">Lo más relevante de la jornada, clasificado por categoría. Toca una tarjeta para ver la cobertura completa.</p>
+<div class="noticias-grid">
+<article class="tarjeta-noticia" style="--categoria:#1479ff">
+<div class="media"><img src="img/local.jpeg" alt="Noticias locales" loading="lazy" decoding="async"><span class="etiqueta-cat">Local</span></div>
+<div class="cuerpo"><h3>Local</h3><p>Lo que pasa en nuestra ciudad y nuestros barrios, contado de cerca.</p><a href="noticias-local.html" class="leer">Leer más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</article>
+<article class="tarjeta-noticia" style="--categoria:#ff7a1a">
+<div class="media"><img src="img/nacional.jpeg" alt="Noticias nacionales" loading="lazy" decoding="async"><span class="etiqueta-cat">Nacional</span></div>
+<div class="cuerpo"><h3>Nacional</h3><p>Las noticias que marcan la agenda del país.</p><a href="noticias-nacional.html" class="leer">Leer más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</article>
+<article class="tarjeta-noticia" style="--categoria:#2fd0c9">
+<div class="media"><img src="img/internacional.jpeg" alt="Noticias internacionales" loading="lazy" decoding="async"><span class="etiqueta-cat">Internacional</span></div>
+<div class="cuerpo"><h3>Internacional</h3><p>Lo que sucede en el mundo y cómo nos afecta.</p><a href="noticias-internacional.html" class="leer">Leer más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</article>
+<article class="tarjeta-noticia" style="--categoria:#b07dff">
+<div class="media"><img src="img/politica.jpeg" alt="Noticias de política" loading="lazy" decoding="async"><span class="etiqueta-cat">Política</span></div>
+<div class="cuerpo"><h3>Política</h3><p>Análisis y cobertura de la actualidad política.</p><a href="noticias-politica.html" class="leer">Leer más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</article>
+<article class="tarjeta-noticia" style="--categoria:#4ade80">
+<div class="media"><img src="img/econimia.jpeg" alt="Noticias de economía" loading="lazy" decoding="async"><span class="etiqueta-cat">Economía</span></div>
+<div class="cuerpo"><h3>Economía</h3><p>Mercados, precios y decisiones que mueven la economía.</p><a href="noticias-economia.html" class="leer">Leer más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</article>
+<article class="tarjeta-noticia" style="--categoria:#e6392f">
+<div class="media"><img src="img/policial.jpeg" alt="Noticias policiales" loading="lazy" decoding="async"><span class="etiqueta-cat">Policial</span></div>
+<div class="cuerpo"><h3>Policial</h3><p>Seguridad ciudadana y cobertura policial responsable.</p><a href="noticias-policial.html" class="leer">Leer más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="deportes" class="franja-suave revelar">
+<div class="envoltorio">
+<div class="fila-destacada">
+<div class="media"><img src="img/deportes.jpeg" alt="Deportes" loading="lazy" decoding="async"></div>
+<div class="texto"><span class="ojo">Sección</span><h2 class="titulo-seccion">Deportes</h2><p>Resultados, análisis y las historias detrás de cada partido, con la pasión de siempre.</p>
+<a href="deportes.html" class="enlace-mas">Ir a Deportes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="cultura" class="revelar">
+<div class="envoltorio">
+<div class="fila-destacada invertida">
+<div class="media"><img src="img/cultura.jpeg" alt="Cultura" loading="lazy" decoding="async"></div>
+<div class="texto"><span class="ojo">Sección</span><h2 class="titulo-seccion">Cultura</h2><p>Arte, tradiciones y la agenda cultural que no te puedes perder.</p>
+<a href="cultura.html" class="enlace-mas">Ir a Cultura <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="entretenimiento" class="franja-suave revelar">
+<div class="envoltorio">
+<div class="fila-destacada">
+<div class="media"><img src="img/entretenimiento.jpeg" alt="Entretenimiento" loading="lazy" decoding="async"></div>
+<div class="texto"><span class="ojo">Sección</span><h2 class="titulo-seccion">Entretenimiento</h2><p>Series, música, tendencias y todo lo que da de qué hablar.</p>
+<a href="entretenimiento.html" class="enlace-mas">Ir a Entretenimiento <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="entrevista" class="revelar">
+<div class="envoltorio">
+<div class="fila-destacada invertida">
+<div class="media"><img src="img/entrevista.jpeg" alt="Entrevista destacada" loading="lazy" decoding="async"></div>
+<div class="texto"><span class="ojo">Destacado</span><h2 class="titulo-seccion">Entrevista</h2><p>Conversaciones a fondo con los protagonistas de la actualidad.</p>
+<a href="entrevista.html" class="enlace-mas">Ir a Entrevista <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="agenda" class="revelar">
+<div class="envoltorio">
+<span class="ojo">Programación semanal</span>
+<h2 class="titulo-seccion">Presentadores e invitados</h2>
+<p class="intro-seccion">Quién conduce el programa cada día y qué invitado especial nos acompaña.</p>
+<!-- Edita cada tarjeta: cambia la imagen (foto del invitado), el horario, el nombre del presentador y el del invitado.
+     Si un día no tiene invitado confirmado, deja la clase "sin-invitado" para que se muestre en cursiva. -->
+<div class="agenda-grid">
+<div class="tarjeta-dia">
+<div class="dia-foto"><img src="img/invitado-lunes.jpg" alt="Foto del invitado del lunes" loading="lazy"></div>
+<div class="dia-nombre">Lunes</div>
+<div class="dia-hora">Agrega el horario</div>
+<div class="dia-fila"><span class="dia-etiqueta">Presentador/a</span><span class="dia-valor">Agrega el nombre</span></div>
+<div class="dia-fila"><span class="dia-etiqueta">Invitado</span><span class="dia-valor">Agrega el invitado</span></div>
+</div>
+<div class="tarjeta-dia">
+<div class="dia-foto"><img src="img/invitado-martes.jpg" alt="Foto del invitado del martes" loading="lazy"></div>
+<div class="dia-nombre">Martes</div>
+<div class="dia-hora">Agrega el horario</div>
+<div class="dia-fila"><span class="dia-etiqueta">Presentador/a</span><span class="dia-valor">Agrega el nombre</span></div>
+<div class="dia-fila"><span class="dia-etiqueta">Invitado</span><span class="dia-valor">Agrega el invitado</span></div>
+</div>
+<div class="tarjeta-dia">
+<div class="dia-foto"><img src="img/invitado-miercoles.jpg" alt="Foto del invitado del miércoles" loading="lazy"></div>
+<div class="dia-nombre">Miércoles</div>
+<div class="dia-hora">Agrega el horario</div>
+<div class="dia-fila"><span class="dia-etiqueta">Presentador/a</span><span class="dia-valor">Agrega el nombre</span></div>
+<div class="dia-fila"><span class="dia-etiqueta">Invitado</span><span class="dia-valor">Agrega el invitado</span></div>
+</div>
+<div class="tarjeta-dia">
+<div class="dia-foto"><img src="img/invitado-jueves.jpg" alt="Foto del invitado del jueves" loading="lazy"></div>
+<div class="dia-nombre">Jueves</div>
+<div class="dia-hora">Agrega el horario</div>
+<div class="dia-fila"><span class="dia-etiqueta">Presentador/a</span><span class="dia-valor">Agrega el nombre</span></div>
+<div class="dia-fila"><span class="dia-etiqueta">Invitado</span><span class="dia-valor">Agrega el invitado</span></div>
+</div>
+<div class="tarjeta-dia sin-invitado">
+<div class="dia-foto"><img src="img/invitado-viernes.jpg" alt="Foto del invitado del viernes" loading="lazy"></div>
+<div class="dia-nombre">Viernes</div>
+<div class="dia-hora">Agrega el horario</div>
+<div class="dia-fila"><span class="dia-etiqueta">Presentador/a</span><span class="dia-valor">Agrega el nombre</span></div>
+<div class="dia-fila"><span class="dia-etiqueta">Invitado</span><span class="dia-valor">Por confirmar</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="videos" class="franja-suave revelar">
+<div class="envoltorio">
+<span class="ojo">Multimedia</span>
+<h2 class="titulo-seccion">Videos</h2>
+<div class="panel-transmision" style="margin-top:30px">
+<div class="panel-cabecera"><h3 style="font-size:1.1rem">Promo del programa</h3></div>
+<video controls preload="metadata" poster="img/portada.jpeg">
+<source src="video/promo.mp4" type="video/mp4">
+Tu navegador no soporta el video.
+</video>
+
+<!-- Para el video de YouTube: pega la URL de tipo "https://www.youtube.com/embed/ID_DEL_VIDEO" en el src del iframe de abajo -->
+
+</div>
+</div>
+</section>
+
+<section id="envivo" class="revelar">
+<div class="envoltorio">
+<span class="ojo">Directo</span>
+<h2 class="titulo-seccion">En Vivo</h2>
+<div class="panel-transmision" style="margin-top:30px">
+<div class="panel-cabecera">
+<span class="insignia-vivo"><span class="punto-vivo" style="background:#fff"></span> En vivo</span>
+</div>
+<!-- Pega aquí el enlace de tu transmisión en directo (YouTube, Facebook, etc.) -->
+<div class="embed-wrap" id="envivoWrap">
+<iframe id="envivoIframe" src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2F100063728401462%2Fvideos%2F1383466297060796%2F&show_text=false&width=267&t=0" title="Transmisión en directo" loading="lazy" allowfullscreen></iframe>
+<div class="embed-vacio" id="envivoVacio">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m10 9 5 3-5 3z"/></svg>
+Agrega el enlace de la transmisión en vivo aquí
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<script async src="https://www.tiktok.com/embed.js"></script>
+
+<section id="galeria" class="franja-suave revelar">
+<div class="envoltorio">
+<span class="ojo">Momentos</span>
+<h2 class="titulo-seccion">Galería</h2>
+<p class="intro-seccion">Toca cualquier foto para verla en grande.</p>
+<div class="galeria-grid" id="galeriaGrid">
+<figure><img src="img/foto1.jpg.jpeg" alt="Foto de galería 1" loading="lazy" decoding="async"></figure>
+<figure><img src="img/entrevista-set-1.jpg" alt="Foto de galería 2" loading="lazy" decoding="async"></figure>
+<figure><img src="img/entrevista-set-2.jpg" alt="Foto de galería 3" loading="lazy" decoding="async"></figure>
+<figure><img src="img/entrevista-set-3.jpg" alt="Foto de galería 4" loading="lazy" decoding="async"></figure>
+</div>
+</div>
+</section>
+
+<section id="patrocinadores" class="revelar">
+<div class="envoltorio" style="text-align:center">
+<span class="ojo" style="justify-content:center">Gracias por su apoyo</span>
+<h2 class="titulo-seccion">Patrocinadores</h2>
+<!-- Para cada patrocinador solo se agrega la imagen y su nombre. -->
+<!-- Cada patrocinador ahora es un enlace: toca el logo y va directo a su Facebook. -->
+<div class="patrocinadores-fila" style="margin-top:30px">
+<a class="patrocinador-item" href="https://www.facebook.com/share/1F7SMybtec/" target="_blank" rel="noopener" aria-label="Facebook de Ramiro Villarroel">
+<img src="img/patro1.png.jpeg" alt="Patrocinador 1" loading="lazy" decoding="async">
+<span class="nombre-patrocinador">RAMIRO</span>
+</a>
+<a class="patrocinador-item" href="https://www.facebook.com/share/18L4gRWty5/" target="_blank" rel="noopener" aria-label="Facebook de Ariana Vallejos">
+<img src="img/patro2.png.jpeg" alt="Patrocinador 2" loading="lazy" decoding="async">
+<span class="nombre-patrocinador">ARIANA</span>
+</a>
+<a class="patrocinador-item" href="https://www.tiktok.com/@dni362?_r=1&_t=ZS-998Sv0l5zXE" target="_blank" rel="noopener" aria-label="TikTok de Daniel Nava">
+<img src="img/patro3.png.jpeg" alt="Patrocinador 3" loading="lazy" decoding="async">
+<span class="nombre-patrocinador">DANIEL</span>
+</a>
+</div>
+</div>
+</section>
+
+<section id="auspiciadores" class="franja-suave revelar">
+<div class="envoltorio" style="text-align:center">
+<span class="ojo" style="justify-content:center">Nuestros aliados</span>
+<h2 class="titulo-seccion">Auspiciadores</h2>
+<p class="intro-seccion" style="margin:0 auto 34px">Marcas que acompañan el programa. Imagen, nombre y redes sociales de cada auspiciador.</p>
+<!-- Para agregar un auspiciador, copia una "tarjeta-auspiciador" completa y cambia la imagen, el nombre y los enlaces de redes (href="#"). -->
+<div class="auspiciadores-grid">
+<div class="tarjeta-auspiciador">
+<img src="img/patro1.png.jpeg" alt="Auspiciador 1" loading="lazy" decoding="async">
+<div class="nombre-auspiciador">RAMIRO VILLAROEL</div>
+<div class="auspiciador-redes">
+<a href="https://www.facebook.com/share/1F7SMybtec/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+<a href="https://www.tiktok.com/@ramirovillarroelro?_r=1&_t=ZS-98k5UymuzDk" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+<a href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+</div>
+</div>
+<div class="tarjeta-auspiciador">
+<img src="img/patro2.png.jpeg" alt="Auspiciador 2" loading="lazy" decoding="async">
+<div class="nombre-auspiciador">ARIANA VALLEJOS </div>
+<div class="auspiciador-redes">
+<a href="https://www.facebook.com/share/18L4gRWty5/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+<a href="https://www.tiktok.com/@michelle_12564?_r=1&_t=ZS-998SrLipVeJ" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+<a href="https://www.instagram.com/mishi_val?igsi=MTgwamVuOHhwMW5kMw==" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+</div>
+</div>
+<div class="tarjeta-auspiciador">
+<img src="img/patro3.png.jpeg" alt="Auspiciador 3" loading="lazy" decoding="async">
+<div class="nombre-auspiciador">DANIEL NAVA</div>
+<div class="auspiciador-redes">
+<a href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+<a href="https://www.tiktok.com/@dni362?_r=1&_t=ZS-998Sv0l5zXE" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+<a href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+</div>
+</div>
+<!-- Auspiciador agregado: Consultorio Especialista Santana. Falta: 1) su logo/foto (reemplazar img/logo.jpeg abajo) y 2) el link real de su Facebook (reemplazar el href="#"). -->
+<div class="tarjeta-auspiciador">
+<img src="img/santa ana.jpeg" alt="Consultorio Especialista Santana" loading="lazy" decoding="async">
+<div class="nombre-auspiciador">Consultorio Especialista Santana</div>
+<div class="auspiciador-redes">
+<a href="https://www.facebook.com/share/1EByBApo9k/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<section id="foro" class="revelar">
+<div class="envoltorio">
+<span class="ojo" style="justify-content:center;display:flex">Tu opinión importa</span>
+<h2 class="titulo-seccion" style="text-align:center">Foro</h2>
+<p class="intro-seccion" style="margin:0 auto 34px;text-align:center">Cuéntanos qué tema te gustaría que cubramos.</p>
+<div class="foro-panel">
+<form id="formForo" novalidate>
+<div class="campo">
+<input id="fNombre" name="nombre" placeholder=" " required>
+<label for="fNombre">Nombre</label>
+</div>
+<div class="campo">
+<input id="fCorreo" name="correo" type="email" placeholder=" " required>
+<label for="fCorreo">Correo</label>
+</div>
+<div class="campo">
+<textarea id="fMensaje" name="mensaje" placeholder=" " required></textarea>
+<label for="fMensaje">Escribe tu sugerencia</label>
+</div>
+<button type="submit" class="btn-primario" style="width:100%">Enviar</button>
+<p id="mensaje-foro" role="status" aria-live="polite"></p>
+</form>
+<p style="text-align:center;margin-top:18px">¿Prefieres escribirnos directo? Por WhatsApp al <a href="https://wa.me/59162768779" target="_blank" rel="noopener">+591 62768779</a></p>
+</div>
+</div>
+</section>
+
+<section id="contacto" class="franja-suave revelar">
+<div class="envoltorio">
+<span class="ojo">Hablemos</span>
+<h2 class="titulo-seccion">Contacto</h2>
+<div class="contacto-grid" style="margin-top:30px">
+
+<a href="https://www.facebook.com/profile.php?id=100090105741938" target="_blank" rel="noopener" class="contacto-tarjeta">
+<span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
+<span><div class="etiqueta-contacto">Facebook</div><div class="valor-contacto">Ver página</div></span>
+</a>
+
+<a href="https://www.tiktok.com/@ramirovillarroelro?_r=1&_t=ZS-98k5UymuzDk" target="_blank" rel="noopener" class="contacto-tarjeta">
+<span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></span>
+<span><div class="etiqueta-contacto">TikTok</div><div class="valor-contacto">Agregar enlace</div></span>
+</a>
+
+<a href="https://wa.me/59162768779" target="_blank" rel="noopener" class="contacto-tarjeta">
+<span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12a8 8 0 1 1-14.5-4.6L4 3l4.8 1.4A8 8 0 0 1 20 12Z"/></svg></span>
+<span><div class="etiqueta-contacto">WhatsApp</div><div class="valor-contacto">+591 62768779</div></span>
+</a>
+
+<a href="mailto:contacto@antesdetodo.com" class="contacto-tarjeta">
+<span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg></span>
+<span><div class="etiqueta-contacto">Correo</div><div class="valor-contacto">contacto@antesdetodo.com</div></span>
+</a>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="envoltorio">
+<div class="footer-grid">
+<div class="footer-marca">
+<div class="nombre">Antes de Todo</div>
+<p>Información con criterio. Noticias, deportes, cultura y entretenimiento, todo en un mismo lugar.</p>
+</div>
+<div>
+<h4>Secciones</h4>
+<ul>
+<li><a href="#noticias">Noticias</a></li>
+<li><a href="deportes.html">Deportes</a></li>
+<li><a href="cultura.html">Cultura</a></li>
+<li><a href="entretenimiento.html">Entretenimiento</a></li>
+</ul>
+</div>
+<div>
+<h4>Programa</h4>
+<ul>
+<li><a href="#agenda">Invitados</a></li>
+<li><a href="#videos">Videos</a></li>
+<li><a href="#envivo">En vivo</a></li>
+<li><a href="#foro">Foro</a></li>
+<li><a href="#contacto">Contacto</a></li>
+<li><a href="#auspiciadores">Auspiciadores</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-base">
+<span>ANTES DE TODO © 2026</span>
+<span>Hecho con criterio, no con relleno.</span>
+</div>
+</div>
+</footer>
+
+<button class="volver-arriba" id="volverArriba" type="button" aria-label="Volver arriba">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="visor" id="visor">
+<button class="visor-cerrar" id="visorCerrar" type="button" aria-label="Cerrar">✕</button>
+<button class="visor-prev" id="visorPrev" type="button" aria-label="Anterior">‹</button>
+<img id="visorImg" src="" alt="" loading="lazy" decoding="async">
+<button class="visor-next" id="visorNext" type="button" aria-label="Siguiente">›</button>
+</div>
+
+<audio id="musica" loop preload="none">
+<source src="audio/musica.mp3" type="audio/mpeg">
+</audio>
+
+<script src="js/script.js"></script>
+</body>
+</html>
